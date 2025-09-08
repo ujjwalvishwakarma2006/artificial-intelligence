@@ -1,0 +1,3 @@
+er) {
+                neuron = Neuron(size);
+            }
