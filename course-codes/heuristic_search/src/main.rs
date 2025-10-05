@@ -1,15 +1,18 @@
-#![allow(dead_code)]
+mod config_utils;
+mod plan_utils;
+pub mod problems {
+    pub mod eight_puzzle;
+    pub mod n_queens;
+    pub mod sat_problem;
+    pub mod travelling_salesman;
+    pub mod river_crossing;
+    pub mod water_jug;
+    pub mod route_finding;
+}
 
-mod configuration_utils;
-mod planning_utils;
-mod eight_puzzle;
+// use problems::eight_puzzle;
 
-use configuration_utils::configuration::{
-    simple_search_bfs,
-    simple_search_dfs,
-    depth_bounded_dfs,
-    simple_search_dfid
-};
 fn main() {
-    eight_puzzle::main();
+    // problems::eight_puzzle::demo();
+    println!("Hello, world!");
 }

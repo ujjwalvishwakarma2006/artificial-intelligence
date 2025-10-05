@@ -155,7 +155,7 @@ pub mod configuration {
             println!("\tCLOSED:\t{:?}", closed);
         }
 
-        while let Some((current, current_depth)) = open.pop_front() {
+        while let Some((current, current_depth)) = open.pop_back() {
             if goal_test(&current) {
                 return Some(current);
             }
