@@ -1,1 +1,0 @@
-C:\Users\ujjwa\Desktop\Projects\artificial-intelligence\course-codes\a_star\target\debug\a_star.exe: C:\Users\ujjwa\Desktop\Projects\artificial-intelligence\course-codes\a_star\src\main.rs C:\Users\ujjwa\Desktop\Projects\artificial-intelligence\course-codes\a_star\src\plan_utils.rs

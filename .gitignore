@@ -1,6 +1,23 @@
-*.exe
-*.o
-*.pdf
+# Rust build artifacts (for multiple projects)
+**/target/
+**/*.rs.bk
 *.pdb
+*.exe
 
+# Cargo lock file (optional - include for binaries, exclude for libraries)
+# **/Cargo.lock
+
+# IDE files
 .vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Debug files
+*.log
